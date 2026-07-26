@@ -12,8 +12,8 @@ const Projects = () => {
       desc: 'Engineered a scalable full-stack MERN application centralizing mentorship, real-time messaging using Socket.IO, and a Lost & Found ecosystem. Integrated an AI Resume Summarizer using NLP (Facebook BART, PyMuPDF) and deployed the AI model as an independent microservice. Secured using JWT authentication while optimizing performance using MongoDB Atlas indexing.',
       image: '/aspira.jpg',
       tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Socket.IO', 'JWT', 'Hugging Face BART'],
-      github: 'https://github.com/Kapil-118/aspira',
-      live: 'https://aspira-demo.vercel.app',
+      github: 'https://github.com/Kapil-118/Aspira2.0',
+      live: 'https://aspira20.vercel.app/',
       featured: true,
     },
     {
